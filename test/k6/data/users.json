@@ -1,0 +1,13 @@
+[
+  { "email": "admin@ecommerce.local", "password": "123456", "role": "admin" },
+  { "email": "cliente1@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente2@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente3@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente4@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente5@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente6@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente7@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente8@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente9@ecommerce.local", "password": "123456", "role": "customer" },
+  { "email": "cliente10@ecommerce.local", "password": "123456", "role": "customer" }
+]

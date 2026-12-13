@@ -1,0 +1,18 @@
+{
+  "name": "ecommerce-performance-lab",
+  "version": "1.0.0",
+  "description": "API didática em memória para testes de performance com k6 e JMeter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand",
+    "test:k6": "k6 run test/k6/main.js",
+    "test:k6:closed": "k6 run -e SCENARIO=closed test/k6/main.js",
+    "test:k6:open": "k6 run -e SCENARIO=open test/k6/main.js",
+    "test:k6:bonus": "k6 run -e SCENARIO=bonus test/k6/main.js",
+    "test:k6:dashboard": "K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=test/k6/reports/relatorio_web_dashboard.html k6 run test/k6/main.js"
+  },
+  "dependencies": {"bcryptjs":"^2.4.3", "express":"^4.21.2", "jsonwebtoken":"^9.0.2", "swagger-ui-express":"^5.0.1"},
+  "devDependencies": {"jest":"^29.7.0", "nodemon":"^3.1.9", "supertest":"^7.0.0"}
+}
